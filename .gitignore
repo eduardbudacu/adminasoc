@@ -1,0 +1,14 @@
+# Credentials - never commit
+.claude/credentials.json
+
+# Machine-local Claude Code settings
+.claude/settings.local.json
+
+# Python build artifacts
+__pycache__/
+*.pyc
+
+# Invoice PDFs - residents' personal/billing data, never commit
+my11/
+my4/
+my5/
